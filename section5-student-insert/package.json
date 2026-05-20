@@ -1,0 +1,17 @@
+{
+  "name": "section5-student-insert",
+  "version": "1.0.0",
+  "description": "Insert student data into MongoDB using Express and Mongoose",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "mongoose": "^8.2.1"
+  },
+  "keywords": ["express", "mongodb", "mongoose", "student"],
+  "author": "Student",
+  "license": "ISC"
+}

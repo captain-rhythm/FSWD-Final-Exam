@@ -1,0 +1,15 @@
+{
+  "name": "section3-postman-api",
+  "version": "1.0.0",
+  "description": "Express API methods for Postman testing",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  },
+  "keywords": ["express", "postman", "api", "crud"],
+  "author": "Student",
+  "license": "ISC"
+}
